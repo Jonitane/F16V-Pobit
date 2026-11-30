@@ -2,7 +2,7 @@
 
 Public downloads and update channel for the F16V-PoBit installer.
 
-[Download the complete F16V-PoBit 2.94 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.94/POBIT_F16V-V2.94.zip)
+[Download the complete F16V-PoBit 2.95 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.95/POBIT_F16V-V2.95.zip)
 
 Enable **Updates** to get **Installer 2.9.0**. If prompted, install it and let it restart. Mod editions **2.9, 2.91, 2.92, 2.93, 2.93.1, 2.93.2 and 2.94** can then update to **2.95**. [2.95 release notes](https://github.com/Jonitane/F16V-Pobit/releases/tag/v2.95).
 
