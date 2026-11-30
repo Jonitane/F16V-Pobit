@@ -5,10 +5,10 @@
       "id": "software",
       "kind": "software",
       "name": "F16V-PoBit Installer",
-      "version": "2.5.0",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.94/POBIT_F16V-Installer-2.5.0.zip",
-      "size": 14352011,
-      "sha256": "b2363dab2c122fa01cb9b171668a96b3e705fb464184d1aa5769c291c5901c03"
+      "version": "2.9.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.95/POBIT_F16V-Installer-2.9.0.zip",
+      "size": 14368069,
+      "sha256": "26a6a445b3107ce1e1c1cb33ec58380c3e61e0199f22255bcb49b1055c2401a2"
     }
   ],
   "component_update": {
@@ -18,10 +18,11 @@
       "2.92",
       "2.93",
       "2.93.1",
-      "2.93.2"
+      "2.93.2",
+      "2.94"
     ],
-    "version": "2.94",
-    "release_id": "20261128_V2.94_online1206",
+    "version": "2.95",
+    "release_id": "20261130_V2.95_online1251",
     "items": [
       {
         "id": "core.resources",
@@ -72,10 +73,10 @@
         "id": "dlc.cpd",
         "kind": "component",
         "name": "DLC",
-        "version": "1.09",
-        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.94/F16V_DLC_CPD_1.09_Update.zip",
-        "size": 36888576,
-        "sha256": "5817cfd41103ea4cbca9c4574db85cd08a8bb4937c25ff5c8ccebde932885c4a"
+        "version": "1.10",
+        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.95/F16V_DLC_CPD_1.10_Update.zip",
+        "size": 36817030,
+        "sha256": "0ea0826fc52a846ad9f85c5ab85a1904683e5e8adc7c7ef137e29f3b050cdee7"
       },
       {
         "id": "dlc.gbu_sdb",
@@ -126,19 +127,19 @@
         "id": "f16v_base",
         "kind": "component",
         "name": "F16V Base",
-        "version": "2.94",
-        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.94/F16V_CORE_2.94_Update.zip",
-        "size": 4830343,
-        "sha256": "b911d0273d5d19665e582127721b22ef1943c881728faa8d4d3957c63ecf83d0"
+        "version": "2.95",
+        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.95/F16V_CORE_2.95_Update.zip",
+        "size": 4882020,
+        "sha256": "5bb9b4142a8078fa34e6eba3f1fd15502ea5f67046ce14b5fb6e26e1a88f47c2"
       },
       {
         "id": "interface.datalink",
         "kind": "component",
         "name": "DataLink",
-        "version": "1.23",
-        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.94/POBIT_F16V_DATALINK_1.23_Update.zip",
-        "size": 743787,
-        "sha256": "6f28405f24998c36d9263a319236a22f6531e81bbf7ffe13f1243943292506c3"
+        "version": "1.24",
+        "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v2.95/POBIT_F16V_DATALINK_1.24_Update.zip",
+        "size": 747355,
+        "sha256": "0ae4acbe4ad99ee170475d705933aa56eababc2b1c53c79bc4333d2863459ebf"
       }
     ]
   }
