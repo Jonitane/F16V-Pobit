@@ -4,7 +4,7 @@ Public downloads and update channel for the F16V-PoBit installer.
 
 [Download the complete F16V-PoBit 2.95 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.95/POBIT_F16V-V2.95.zip)
 
-Enable **Updates** to get **Installer 2.9.0**. If prompted, install it and let it restart. Mod editions **2.9, 2.91, 2.92, 2.93, 2.93.1, 2.93.2 and 2.94** can then update to **2.95**. [2.95 release notes](https://github.com/Jonitane/F16V-Pobit/releases/tag/v2.95).
+Existing **3.0.2** installations can update to **3.0.3**. [Download visual installer 4.1](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.0.3/POBIT_F16V-Installer-4.1.zip) and replace the closed installer manually; the revised English guide is included. Then open the installer and check for component updates. [3.0.3 release notes](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.0.3).
 
 Click **Select path** and choose your aircraft path once. The installer identifies the entry and saves the setup automatically. Select Core and the optional components you want, then install them.
 
