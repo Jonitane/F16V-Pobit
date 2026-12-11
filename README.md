@@ -1,23 +1,15 @@
 # F16V-PoBit
 
-Public downloads and update channel for the F16V-PoBit installer.
+**Current baseline: F16V-PoBit V3.1 + public installer V1.0.**
 
-[Download the complete F16V-PoBit 3.0.3 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.0.3/POBIT_F16V-V3.0.3.zip)
+- [Download the V3.1 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v3.1)
+- [Complete components and public installer V1.0](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.1)
+- [Download public installer V1.0](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/POBIT_F16V-Installer-1.0.zip)
 
-Existing **3.0.2** installations can update to **3.0.3**. [Download visual installer 4.2](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.0.3/POBIT_F16V-Installer-4.2.zip) once to obtain installer self-updates. Keep startup update checks enabled for automatic download, replacement and restart. The revised English guide is included. [3.0.3 release notes](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.0.3).
+This release provides 32 complete component archives covering all 33 component identities. WarHUD-CG is included in the WarHUD archive.
 
-Click **Select path** and choose your aircraft path once. The installer identifies the entry and saves the setup automatically. Select Core and the optional components you want, then install them.
+Only the public installer V1.0 from this release supports these component packages and the current update channel. All previous update channels and update downloads have been retired. Future updates start from this baseline.
 
-Keep **Updates** checked to check this repository when the installer opens. When updates are available, choose the items to download. Existing selected components are removed and installed automatically; the installer restarts itself when updating its own software. Failed replacements restore the previous files.
+For the initial switch, download and fully extract the V3.1 complete package, then run `F16V-PoBit.exe` from its `F16V-PoBit` folder. Read the included `User Guide.html` for installation and component selection. Component ZIPs can also be placed in this installer's `Updates` folder.
 
-The path panel retains its title, instructions, target status and **Guide**. Its only selection action is **Select path**. The header contains only the **Updates** checkbox.
-
-Directory rules remain configurable through `F16V-PoBit.exe --set-layout path-to-rules.json`; the command migrates existing component, download and backup folders and keeps original-backup references. See the included User Guide.
-
-This repository is a download channel. Current installers use [updates-v2.json](updates-v2.json). The [legacy feed](updates.json) serves older installers. Software-only releases do not include Core or DLC assets. Component releases are added after their normal review and delivery process; new or disabled components are never silently enabled by an update.
-
-The release channel uses the [update-list format](update-format.json). Each component keeps its own identity and version, and each download points to a ZIP attached to a release in this repository.
-
-Installer versions, public mod release numbers, Core versions and DLC versions are independent. The updater compares each item's own identity/version, checks its required installer version, then checks the downloaded package identity and version. GitHub release tags never substitute for a package version. When software and component updates are selected together, the installer updates first and automatically resumes only the approved component selection after restarting.
-
-Installer caches, installation records, transaction snapshots and diagnostics are stored under the installer directory. Old game-folder management data is migrated after verification. Unreferenced failed caches are removed. Backups retain first replaced game originals only; old software, component and update payload history is discarded after the transaction completes.
+Installer self-updates are available through the new channel. Close DCS before applying changes.
