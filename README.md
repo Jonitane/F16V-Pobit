@@ -13,3 +13,5 @@ Only the public installer V1.0 from this release supports these component packag
 For the initial switch, download and fully extract the V3.1 complete package, then run `F16V-PoBit.exe` from its `F16V-PoBit` folder. Read the included `User Guide.html` for installation and component selection. Component ZIPs can also be placed in this installer's `Updates` folder.
 
 Installer self-updates are available through the new channel. Close DCS before applying changes.
+
+[Read the complete V3.1 release notes](CHANGELOG.md).
