@@ -1,0 +1,461 @@
+{
+  "schema": "f16v.channels.updates/1",
+  "channel": "release",
+  "repository": "Jonitane/F16V-Pobit",
+  "installer_versions": [
+    "1.0"
+  ],
+  "version": "3.2",
+  "label": "V3.2",
+  "release_id": "20261217_V3.2_Release",
+  "items": [
+    {
+      "id": "f16v_base",
+      "kind": "component",
+      "name": "F16V Core",
+      "version": "3.2",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_CORE_3.2_Update.zip",
+      "sha256": "b0ca484dd971fddbd31108bfe714506e08e8ee7e33432cf82f36cdbb67e7b48c",
+      "size": 32008442
+    },
+    {
+      "id": "interface.datalink",
+      "kind": "component",
+      "name": "DataLink",
+      "version": "1.50",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/POBIT_F16V_DATALINK_1.50_Update.zip",
+      "sha256": "575ec700cb5c00b20425736605c290b900575dacb8f8f011108a99a240edef24",
+      "size": 799743
+    },
+    {
+      "id": "core.resources",
+      "kind": "component",
+      "name": "Shared Resources",
+      "version": "1.10",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/POBIT_F16V_RESOURCES_1.10_Update.zip",
+      "sha256": "8f20abf98eb7cb061cd54ff6f51b8eec81aaa350c1c68a97dc7b858ccfa4a6c9",
+      "size": 300172516
+    },
+    {
+      "id": "dlc.weapon_agm88",
+      "kind": "component",
+      "name": "AGM-88",
+      "version": "1.07",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_AGM88_1.07_Update.zip",
+      "size": 652,
+      "sha256": "03c7b8fd27f2546db99f303bc5af2e3fce34a27d6988e36541dab2680cb55a30",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.weapon_agm88j",
+      "kind": "component",
+      "name": "AGM-88J",
+      "version": "1.03",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_AGM88J_1.03_Update.zip",
+      "size": 650,
+      "sha256": "90a34dc2b1b2c0165af8a2cf95dd0a355c471762bf00bbcce705969c5005eb48",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.alq_213",
+      "kind": "component",
+      "name": "ALQ-213",
+      "version": "1.06",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_ALQ_213_1.06_Update.zip",
+      "size": 25752651,
+      "sha256": "2d20f285212b9dd365b331d22f7feef2dff64dc7a0b962ee067105fcac5c1d98",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.alr_69",
+      "kind": "component",
+      "name": "ALR-69",
+      "version": "1.05",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_ALR_69_1.05_Update.zip",
+      "size": 11941063,
+      "sha256": "635b81782a161e25ebe9976d891acb0559c26ec19bb3d76f4d1cf924647af7ed",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.weapon_amraam",
+      "kind": "component",
+      "name": "AMRAAM",
+      "version": "1.05",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_AMRAAM_1.05_Update.zip",
+      "size": 657,
+      "sha256": "fd7e0b938e939f7b0b6a886ca9b7c4df51eabef8b18924868f3e28d4905faab7",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.aaq13",
+      "kind": "component",
+      "name": "AN/AAQ-13",
+      "version": "1.10",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_AAQ13_1.10_Update.zip",
+      "size": 622,
+      "sha256": "3ed7ec6f3b938174bc744371d1c11bde2e658343122605c30f0847c04ddf6cc5",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.aww13",
+      "kind": "component",
+      "name": "AN/AWW-13",
+      "version": "1.02",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_AWW13_1.02_Update.zip",
+      "size": 628,
+      "sha256": "c6dc1fdf54c21d4f0fb9dbdd5796097c7c4b21bbbf687febbac0f4cd94562233",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.weapon_apkws",
+      "kind": "component",
+      "name": "APKWS",
+      "version": "1.01",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_APKWS_1.01_Update.zip",
+      "size": 656,
+      "sha256": "0c5a4ed106f3612fa68b43fef36c44f19d90ce0b72b7fcb1cb5974ea1104d965",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.aspis_ii",
+      "kind": "component",
+      "name": "ASPIS II",
+      "version": "1.04",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_ASPIS_II_1.04_Update.zip",
+      "sha256": "ce46f50f26bd626ba7e8846acce9f523c6fb5d2f9c5a528d4a11c5e59b944529",
+      "size": 70878931
+    },
+    {
+      "id": "dlc.atd",
+      "kind": "component",
+      "name": "ATD",
+      "version": "1.08",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_ATD_1.08_Update.zip",
+      "size": 15062514,
+      "sha256": "1f9c9087b7038654d4edddc318ecb669ae4dc6c64cc0ac0d17878ea5777a1cf6",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.aux",
+      "kind": "component",
+      "name": "AUX",
+      "version": "1.09",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_AUX_1.09_Update.zip",
+      "size": 92839,
+      "sha256": "4c779c0687228ae4d60c5e088b42baab19f164b1d76cefb217a6d89908f58148",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.beast_loadouts",
+      "kind": "component",
+      "name": "Beast Loadouts",
+      "version": "1.02",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_BEAST_LOADOUTS_1.02_Update.zip",
+      "size": 727,
+      "sha256": "b7fc4d39cbea4289b860281d17b83e7c36e4a1eed2aac8fcbb520110a102fc71",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.cft",
+      "kind": "component",
+      "name": "CFT",
+      "version": "1.04",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_CFT_1.04_Update.zip",
+      "size": 137498,
+      "sha256": "4de8e32079f0001d1992d2ed3c2407694a81e7b12bdbc44003c6dc32cc558991",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.cpd",
+      "kind": "component",
+      "name": "CPD",
+      "version": "1.13",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_CPD_1.13_Update.zip",
+      "sha256": "4db2e065a2e836214be71e00f6c987e2f93be2c22bc675a54ee6a69a25611f41",
+      "size": 37038086
+    },
+    {
+      "id": "dlc.dms_a10",
+      "kind": "component",
+      "name": "DMS for A-10",
+      "version": "1.02",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_DMS_A10_1.02_Update.zip",
+      "size": 752,
+      "sha256": "4097b352cf974b4c6dbec7e01a265ddb2ce83ceac0d2b9ef32da7f4a0ad770b6",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.ecm_lights_link16",
+      "kind": "component",
+      "name": "ECM Lights and Link 16",
+      "version": "1.02",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_ECM_LIGHTS_LINK16_1.02_Update.zip",
+      "size": 7160671,
+      "sha256": "68bbe733d7e28e8c63c2b992104ba11d1be99133fb1dfaecdff2464e66acefc5",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.gbu_sdb",
+      "kind": "component",
+      "name": "GBU / SDB",
+      "version": "1.13",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_GBU_SDB_1.13_Update.zip",
+      "size": 637,
+      "sha256": "01bed70d7e6f11f892c82dffa18befa44d5556fe0fdc8bc824675793b708af67",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.weapon_gbu_too",
+      "kind": "component",
+      "name": "GBU TOO",
+      "version": "1.04",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_GBU_TOO_1.04_Update.zip",
+      "size": 654,
+      "sha256": "86c6c93c7ea513eed05b82eb7191cb7a1e62fc1a5cd8b486f84660657e40cc61",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.cockpit_hd",
+      "kind": "component",
+      "name": "HD Cockpit Textures",
+      "version": "1.08",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_COCKPIT_HD_1.08_Update.zip",
+      "sha256": "380872ff83e2c255edefb1efac549d339a85f286c4dfddc43d6035fc21d6d8f9",
+      "size": 135071588
+    },
+    {
+      "id": "dlc.color_tgp",
+      "kind": "component",
+      "name": "HD TGP",
+      "version": "1.04",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_HD_TGP_1.04_Update.zip",
+      "size": 1345,
+      "sha256": "b7ec011eb4dee58e1a9781e1b5af3a0358bdeed2e3d05e28e212a927b5d5bb32",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.hmd_to_nvg",
+      "kind": "component",
+      "name": "HMD to NVG",
+      "version": "1.02",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_HMD_TO_NVG_1.02_Update.zip",
+      "size": 712,
+      "sha256": "b0a5d9555dfcd5c092004b504446b654302ff80f42391b40f0b4ee430e9f0d90",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.no_iff",
+      "kind": "component",
+      "name": "No IFF",
+      "version": "1.01",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_NO_IFF_1.01_Update.zip",
+      "size": 164005,
+      "sha256": "a4acbcb25b6464722f58dab140b0b661c8127aae821846dcf3d8724676715aed",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.pids_plus",
+      "kind": "component",
+      "name": "PIDS+",
+      "version": "1.07",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_PIDS_PLUS_1.07_Update.zip",
+      "size": 634,
+      "sha256": "602fcee170af513b32c49043eb5ec2ebc2ddafaecc7c77f0b43f5f809b9332f8",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.pw220",
+      "kind": "component",
+      "name": "PW-220",
+      "version": "1.03",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_PW220_1.03_Update.zip",
+      "sha256": "5b5b43bcccb7fae6d6913c3fd40889d058dfd891c8ee7956d6038f60746f0621",
+      "size": 8437266
+    },
+    {
+      "id": "dlc.pw229",
+      "kind": "component",
+      "name": "PW-229",
+      "version": "1.04",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_PW229_1.04_Update.zip",
+      "sha256": "9641b352d61df075e1309b1cb0079326d94da2c28d875f134402a5a6dcd224fc",
+      "size": 4546710
+    },
+    {
+      "id": "dlc.helmet_scorpion_hmd",
+      "kind": "component",
+      "name": "Scorpion HMD",
+      "version": "1.04",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_HELMET_SCORPION_HMD_1.04_Update.zip",
+      "sha256": "2cf0b072105ae08eb743d72c0276efc57f8daff80da751d58344ab9c0640ba7b",
+      "size": 14723912
+    },
+    {
+      "id": "dlc.helmet_scorpion",
+      "kind": "component",
+      "name": "Scorpion NVG",
+      "version": "1.04",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_HELMET_SCORPION_1.04_Update.zip",
+      "size": 14018018,
+      "sha256": "7e4421052c51464bb11b2a355eca2a48ddbbaeb9a65383c1f27d75f1dbe4d357",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.weapon_sow",
+      "kind": "component",
+      "name": "Stand-off Weapons",
+      "version": "1.05",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.1/F16V_DLC_WEAPON_SOW_1.05_Update.zip",
+      "size": 643,
+      "sha256": "4b18c34584a1782ddbe12a2b4c587e65b990f7d2b55a823b185de5b0563ac5c6",
+      "min_installer": "1.0",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "dlc.war_hud_cg",
+      "kind": "component",
+      "name": "WarHud",
+      "version": "1.09",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0"
+      ],
+      "min_installer": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/F16V_DLC_WAR_HUD_1.09_Update.zip",
+      "sha256": "7ec3b2a22cb62f01fd2c0ff83fc9d374d8210d5ff8e5dfd60e5ce03d1355d9b3",
+      "size": 25490773
+    }
+  ]
+}

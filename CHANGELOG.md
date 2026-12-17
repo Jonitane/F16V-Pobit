@@ -1,3 +1,24 @@
+# F16V-PoBit V3.2 Release Notes
+
+**Updates:**
+
+- **Installer:** Save and recall component profiles, review pending changes and reuse local files when re-enabling components. The installer now shows the installed release beside the product name. The V3.2 package includes installer 1.0.1.
+- **Cockpit:** Updated the HD cockpit textures, CPD surfaces and Scorpion helmet resources. HD cockpit textures and CPD can be selected independently.
+- **WarHud:** The previous styles are now a single WarHud option above CPD. It uses the CG model.
+- **Displays:** Updated HUD, HMD and CPD symbol positioning. The CPD map starts at brightness 012 and contrast 053. FLY starts at GRAY brightness 022 and contrast 085. Press CRS to view the overall brightness.
+- **Avionics and stores:** Updated the DataLink connector for DCS World 2.9.34.31370, added the IRIS-T loadout icon and spread out GBU-53 preparation when carrying multiple stores.
+
+**Fixes:**
+
+- **CPD:** Corrected missing waypoint and target markers, incomplete colored text on SMS and the FLY background brightness control.
+- **Weapon pages:** Revised video switching on WPN, restored the Maverick MAN/AUTO controls and fixed sensor-of-interest selection for AGM-84 when CPD is absent.
+- **Lighting and night vision:** Restored the AUX tail lights and kept ASPIS II status lights independent of panel backlighting. The night vision display switches off earlier when raising the Scorpion goggles.
+- **Component changes:** Improved handling of shared cockpit and helmet files when changing selections. ATD can be used without CPD.
+
+Close DCS before updating. Keep your existing installer folder, records and backups. Let the installer update and restart first. If automatic checks are off, choose **Check for updates**. Review the components, then choose **Download and install**. For a fresh installation, extract the entire V3.2 archive and run `F16V-PoBit.exe` inside the extracted folder.
+
+---
+
 # F16V-PoBit V3.1 Release Notes
 
 **Updates:**
