@@ -7,21 +7,22 @@
     "1.0.13"
   ],
   "from_versions": [
-    "3.5"
+    "3.5",
+    "3.5.1"
   ],
-  "version": "3.5.1",
-  "core_version": "3.51.8",
-  "label": "V3.5.1 Release",
-  "release_id": "20261226_V3.5.1_Update",
+  "version": "3.5.2",
+  "core_version": "3.51.9",
+  "label": "V3.5.2 Release",
+  "release_id": "20261226_V3.5.2_Update",
   "items": [
     {
       "id": "f16v_base",
       "kind": "component",
       "name": "F16V Core",
-      "version": "3.51.8",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.1/F16V_CORE_3.51.8.zip",
-      "size": 4758043,
-      "sha256": "154cf7dbe94aeadd5e1c3a55a490077f2705ca1b9d1db362524657f3e7b1f74f",
+      "version": "3.51.9",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.2/F16V_CORE_3.51.9.zip",
+      "size": 4774064,
+      "sha256": "aa265aa8a74884d0bc2047f922ad1b7cb20f1681f3e7fecfe108e2c96312cda7",
       "min_installer": "1.0.12",
       "channel": "f16v.public.1",
       "installer_versions": [
@@ -48,10 +49,10 @@
       "id": "core.resources",
       "kind": "component",
       "name": "Shared Resources",
-      "version": "1.79",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.1/POBIT_F16V_RESOURCES_1.79_Update.zip",
-      "size": 538216072,
-      "sha256": "99431aa182fe05478e10fe1932e44793598bb1b60a6d1b7afea444ed0921037b",
+      "version": "1.80",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.2/POBIT_F16V_RESOURCES_1.80_Update.zip",
+      "size": 538217292,
+      "sha256": "ccd20aa8a8b80577b921962d879fe267710b8087028d4315944210b7fbee674c",
       "min_installer": "1.0.12",
       "channel": "f16v.public.1",
       "installer_versions": [
@@ -63,16 +64,31 @@
       "id": "dlc.f16d",
       "kind": "component",
       "name": "F-16D",
-      "version": "1.89",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.1/F16V_DLC_F16D_1.89.zip",
-      "size": 131758862,
-      "sha256": "8d5de87258ad8e9272e926b4e7f75e67ee22e9ba9de6d345e2705104ec593f71",
+      "version": "1.90",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.2/F16V_DLC_F16D_1.90.zip",
+      "size": 131692505,
+      "sha256": "af7380279ee1dab2f1e89615e0febe3a9126ba13ffc3592a285a52324cb51a96",
       "min_installer": "1.0.12",
       "channel": "f16v.public.1",
       "installer_versions": [
         "1.0.12",
         "1.0.13"
       ]
+    },
+    {
+      "id": "dlc.pilot_motion",
+      "name": "Pilot Motion System",
+      "kind": "component",
+      "channel": "f16v.public.1",
+      "min_installer": "1.0.12",
+      "installer_versions": [
+        "1.0.12",
+        "1.0.13"
+      ],
+      "version": "1.16",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.2/F16V_DLC_PILOT_MOTION_1.16.zip",
+      "sha256": "dbc1191fba145ed9ee15a8b56b6ad5a5ffd0907fda14371619d54543ac07fe64",
+      "size": 3215694
     }
   ]
 }

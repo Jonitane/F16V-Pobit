@@ -1,3 +1,23 @@
+# F16V-PoBit V3.5.2 Release Notes
+
+**Updates**
+
+- **CPD FULL** Fuel lines and valves now follow the fitted wing tanks, centerline tank and conformal fuel tanks. A fitted CFT still shows its closed valve when transfer is off.
+- **Pilot motion** Updated torso, head and arm movement in both seats and in external views. Changing seats clears the previous crew member's body and hose offsets.
+
+**Fixes**
+
+- **F-16D rear seat** Raising or lowering the seat now moves the viewpoint in the same direction. The front seat keeps its original travel.
+- **Ejection** The F-16D rear seat and its fittings now disappear from external views when the rear crew member ejects. The fixed rails stay in place.
+
+## Install the update
+
+Close DCS World. Open your V3.5 or V3.5.1 installer, choose **Release** if prompted, and check for updates. If the installer updates to 1.0.13, let it restart and check again. Select **Download and install** and keep Core, Shared Resources and DataLink selected together. Include the F-16D and Pilot Motion updates. An existing copy of DataLink 1.54 is reused.
+
+Confirm **V3.5.2 Release** after updating. For a new installation, extract the [V3.5.1 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.1/POBIT_F16V-V3.5.1.zip) and check for updates. The [English and Chinese user guide](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) is a separate download.
+
+---
+
 # F16V-PoBit V3.5.1 Release Notes
 
 **Updates**
