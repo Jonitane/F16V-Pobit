@@ -1,24 +1,18 @@
-# F16V-PoBit
+# F16V-PoBit updates
 
-**V3.2 Release** · Installer 1.0.1
+**V3.5.1 Release** · Installer 1.0.12
 
-[Download the complete V3.2 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.2/POBIT_F16V-V3.2.zip) · [Installer 1.0.1](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/POBIT_F16V-Installer-1.0.1.zip) · [Release notes](CHANGELOG.md)
+[Release notes](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.5.1) · [V3.5 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v3.5) · [User guide in English and Chinese](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) · [National flags](https://github.com/Jonitane/F16V-Pobit/releases/tag/national-flags-v1)
 
-## New installation
+## Update V3.5
 
-Close DCS World. Extract the complete package to a writable folder, open the extracted F16V-PoBit folder and run F16V-PoBit.exe. Select your DCS World folder, choose your components and click **Install**. The included User Guide.html covers installation and setup.
+1. Close DCS World. Open the installer in your existing V3.5 folder. Choose **Release** and select **Check for updates**.
+2. Let the installer update to 1.0.12 and restart. This installer uses the Release channel only.
+3. Check for updates again if needed. Select **Download and install**. Keep Core, DataLink and Shared Resources together and update F-16D. The installer reuses Shared Resources 1.79 if it is already present.
+4. Confirm **V3.5.1 Release**. The component versions are Core 3.51.8, DataLink 1.54, Shared Resources 1.79 and F-16D 1.89.
 
-## Updating from V3.1
+## First installation and earlier releases
 
-1. Close DCS World and open your existing installer. Keep its folder, records and backups.
-2. Check for updates if automatic checks are disabled. Allow the installer to update to 1.0.1 and restart.
-3. Confirm the DCS World folder, review the component list and click **Download and install**. Update Core, DataLink, Shared Resources and enabled components together.
-4. Check that the installer shows **V3.2 Release**. If an update was interrupted, keep the existing files and use **Recover** when prompted.
+The update starts from V3.5. Earlier installers may report an incompatible catalog. Keep previous folders, records and backups. For a fresh installation, extract the [complete V3.5 ZIP](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v3.5) to a new folder outside DCS World, open `F16V-PoBit.exe` and follow the steps above.
 
-Allow space for downloads, staged files and backups. The installer archive by itself does not include the mod components.
-
-## Component downloads
-
-The [V3.2 update release](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.2) contains the installer and 10 changed component archives. The [Release catalog](updates-switchable-v1.json) lists all 32 components, including 22 unchanged archives from [V3.1](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.1).
-
-Use the installer to select the required downloads. WarHud now has a single option using the CG model.
+[Previous releases and changes](CHANGELOG.md)

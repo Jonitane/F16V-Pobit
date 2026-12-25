@@ -1,3 +1,29 @@
+# F16V-PoBit V3.5.1 Release Notes
+
+**Updates**
+
+- **Installer 1.0.12** The installer checks for its own update first and restarts before checking components. It now uses the Release channel only. Export all saved presets for an aircraft in one JSON file, preview conflicts and missing equipment, and import without replacing existing defaults.
+- **CPD FULL** Select FULL from the format menu to see tank quantities, fuel flow and transfer status. Use the page controls to set external tank priority and manage CFT transfer.
+- **F-16D** Updated the rear canopy, seat-specific cockpit controls and crew displays. Rear-seat mask and night vision movements are synchronized. A player in the rear seat takes control of pilot movements.
+- **Aircraft configuration** Updated internal fuel capacity for the F-16D, including the aircraft without a rear crew member. The single-seat aircraft retains its existing capacity.
+
+**Fixes**
+
+- **Cockpit equipment** Corrected missing single-seat instruments with some equipment combinations. Fixed flag selection and improved feedback when a preset requires unavailable equipment.
+- **Multiplayer** Improved equipment selection for fixed slots and dynamic spawns. Updated rear-seat joining and cockpit refresh after changing seats.
+- **Displays** Corrected fuel indications and button response on FULL. Fixed the black kneeboard after entering the F-16D or changing seats.
+
+## Updating from V3.5
+
+1. Close DCS World. Keep the V3.5 installer folder, records and backups. In installer 1.0.5, choose **Release** and select **Check for updates**.
+2. Allow installer 1.0.12 to download and restart. If no new check starts, select **Check for updates** again.
+3. Select **Download and install** for Core, DataLink and F-16D. Keep Shared Resources selected with Core. An existing copy of Shared Resources 1.79 is reused.
+4. Confirm that the installer shows **V3.5.1 Release**. The Core component has its own version number, 3.51.8.
+
+V3.5 is the starting point for this update. Earlier installers may report an incompatible catalog. For a new installation, use the [V3.5 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v3.5) before updating. The [English and Chinese user guide](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) is a separate download.
+
+---
+
 # F16V-PoBit V3.2 Release Notes
 
 **Updates:**
