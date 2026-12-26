@@ -1,3 +1,24 @@
+# F16V-PoBit V3.5.4 Release Notes
+
+**Updates**
+
+- **Installer 1.0.18** The installer checks older component copies after an update. It removes a copy only when it matches a known release, no installation references it and the replacement is confirmed. It preserves modified folders, unknown files and original backups.
+- **Update downloads** The installer can switch to a second catalog address if the first fails. Retrying keeps usable downloads and your selections.
+
+**Fixes**
+
+- **Cockpit textures** Shared Resources can now use matching TGA or DDS cockpit textures. If an archive is missing or unreadable, the installer checks other available sources.
+- **F-16D throttle** Rapid throttle movement when flying solo or returning to solo flight could trigger an alignment prompt and block input. Small hardware axis movements could also override rear-seat keyboard throttle commands. Both issues are addressed. Two-crew handover protection remains in place.
+- **Crew changes** Brief crew list changes as the other pilot leaves are less likely to reset instruments and controls repeatedly.
+
+## How to update
+
+Close DCS World and keep your installer folder and backups. Starting with V3.5, check for updates and upgrade the installer to **1.0.18** first. After it restarts, check again and select **Download and install**. Confirm **V3.5.4 Release**.
+
+For a new installation, extract the [V3.5.3 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.3/POBIT_F16V-V3.5.3.zip) first, then follow the update steps above.
+
+---
+
 # F16V-PoBit V3.5.3 Release Notes
 
 **Updates**

@@ -6,17 +6,18 @@
     "1.0.12",
     "1.0.13",
     "1.0.15",
-    "1.0.17"
+    "1.0.17",
+    "1.0.18"
   ],
   "items": [
     {
       "id": "software",
       "kind": "software",
       "name": "F16V-PoBit Installer",
-      "version": "1.0.17",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.3/POBIT_F16V-Installer-1.0.17.zip",
-      "size": 74375413,
-      "sha256": "8b851cef5b4a9c70c8b9a700aeaa775337da6e1ea39fbabd0d1fcef57a8f47c0",
+      "version": "1.0.18",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.4/POBIT_F16V-Installer-1.0.18.zip",
+      "size": 74401658,
+      "sha256": "7cd77b80ea6e6d47e659d9049d44291da5e8c8734a4b0cd7bb3213792593b18a",
       "min_installer": "1.0.5",
       "channel": "f16v.public.1",
       "installer_versions": [
@@ -24,7 +25,8 @@
         "1.0.12",
         "1.0.13",
         "1.0.15",
-        "1.0.17"
+        "1.0.17",
+        "1.0.18"
       ]
     }
   ]
