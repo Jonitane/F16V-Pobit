@@ -1,3 +1,25 @@
+# F16V-PoBit V3.5.3 Release Notes
+
+**Updates**
+
+- **F-16D** In single player, the throttle responds to your next axis input after a seat change without an alignment prompt. In multiplayer, fixed slots set to Auto use the aircraft owner's preferences for unspecified equipment.
+- **Scorpion HMD** Identified flight members appear in blue. Other friendly aircraft appear in green within 80 nautical miles. The display also shows valid Link 16 surveillance tracks.
+- **Installer 1.0.17** Required updates stay selected for both local and online packages. Optional components can still be deselected.
+
+**Fixes**
+
+- **Two-seat displays** Restored the rear HUD TV and right MFD repeater. Improved cursor tracking between seats and corrected targeting pod jumps after cursor zero.
+- **CPD FULL** Corrected fuel routing, transfer indications and tank quantities. The display now distinguishes empty external tanks from missing tanks.
+- **Pilot motion** Corrected head and neck position and restored the rear pilot's hand movements when toggling night vision or the visor in multiplayer.
+
+## Installation
+
+Close DCS World and keep your current installer folder and backups. For V3.5, V3.5.1 or V3.5.2, select **Release** if prompted and check for updates. Update the installer to **1.0.17** first. After it restarts, check again, include F-16D and Pilot Motion if offered, and select **Download and install**. Confirm **V3.5.3 Release**.
+
+For a new installation, extract the [complete V3.5.3 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.3/POBIT_F16V-V3.5.3.zip) to a writable folder outside DCS World and run `F16V-PoBit.exe`. The [English and Chinese manual](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) is available separately.
+
+---
+
 # F16V-PoBit V3.5.2 Release Notes
 
 **Updates**
