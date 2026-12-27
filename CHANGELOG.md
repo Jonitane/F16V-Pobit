@@ -1,3 +1,28 @@
+# F16V-PoBit V3.53 Release Notes
+
+**Updates**
+
+- **Digital Altimeter** Both seats now support the optional instrument. Altitude updates at 50 Hz in normal operation. White digits follow the instrument brightness control. Cold starts begin in STBY. Select ELEC after power-up for altitude tracking. In standby, altitude holds while pressure remains adjustable.
+- **F-16D helmet displays** Each seat uses its own helmet selection with JHMCS, Scorpion HMD or Scorpion NVG. Rear-seat HMCS brightness now has key and axis bindings.
+- **Cockpit flags** The [flag library](https://github.com/Jonitane/F16V-Pobit/releases/tag/national-flags-v2) adds 25 designs for a total of 55. The US flag is included. Download the others as needed.
+- **ATD** R2 on the TAC page cycles through normal, PRI, PRI with U, and U. Unknown contacts now use a green U.
+- **Exterior** Updated the paint finish on the dorsal spine, tail housing and conformal fuel tanks.
+- **Installer 1.0.27** Added the Digital Altimeter option and a link to the [English and Chinese manual](https://jonitane.github.io/F16V-PoBit-Downloads/).
+
+**Fixes**
+
+- **F-16D multiplayer** Corrected seat switching and rear-seat requests in fixed slots. Explicit mission settings take priority, while AUTO and unspecified options follow the aircraft owner's preferences.
+- **Fuel display** The CPD page selector, bottom label and SMS fuel bar now read FUEL. Fuel quantity selectors in the standard and CPD cockpits now include CFT markings. Each seat retains its FUEL page selection independently. The page buttons and physical selector no longer move each other.
+- **Installation and recovery** Corrected Windows 10 access to legacy drag chute folders. When DCS restores the original cockpit model, the installer can verify the original or its backup before rebuilding.
+
+## Installation
+
+Close DCS World and keep your installer folder and backups. From V3.5 onward, check for updates and upgrade the installer to **1.0.27** first. After it restarts, check again and select **Download and install**. To use the new instrument, select **Digital Altimeter** in the update list and enable it under **Cockpit equipment**. Deselect CPD to see the altimeter. Confirm **V3.53 Release**.
+
+For a new installation, extract the [V3.53 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.53/POBIT_F16V-V3.53.zip) and run `F16V-PoBit.exe`.
+
+---
+
 # F16V-PoBit V3.5.4 Release Notes
 
 **Updates**
