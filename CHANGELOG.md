@@ -1,3 +1,19 @@
+# F16V-PoBit V3.54 Release Notes
+
+**Updates**
+
+- **Rear-seat HUD TV** Hold TEST for five seconds to toggle between background video and HUD symbology alone. To switch back, move the selector out of TEST and hold TEST again for five seconds. A short test still shows the grayscale pattern and crosshair.
+
+**Fixes**
+
+- **F-16D fixed slots** When the aircraft owner has confirmed a two-seat configuration but the slot list shows only the pilot, you can request the rear seat under the same aircraft number. The list refreshes when the second seat appears. Owner approval, any required password and server confirmation still apply.
+
+## How to update
+
+Both crew members should use **V3.54 Release**. Close DCS World, check for updates and select **Download and install**. Only Core changes from V3.53. For a new installation, extract the [V3.53 complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.53/POBIT_F16V-V3.53.zip) and check for updates.
+
+---
+
 # F16V-PoBit V3.53 Release Notes
 
 **Updates**

@@ -12,21 +12,22 @@
     "3.5.21",
     "3.5.3",
     "3.5.4",
-    "3.5.5"
+    "3.5.5",
+    "3.53"
   ],
-  "version": "3.53",
-  "core_version": "3.51.15",
-  "label": "V3.53 Release",
-  "release_id": "20261228_V3.53_Release",
+  "version": "3.54",
+  "core_version": "3.51.16",
+  "label": "V3.54 Release",
+  "release_id": "20261228_V3.54_Update",
   "items": [
     {
       "id": "f16v_base",
       "kind": "component",
       "name": "F16V Core",
-      "version": "3.51.15",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.53/F16V_CORE_3.51.15.zip",
-      "size": 4937801,
-      "sha256": "f255fa0790ee07683794d48fe8972ab0a7d274f647bfd47fca20edd1dc3f5138",
+      "version": "3.51.16",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.54/F16V_CORE_3.51.16.zip",
+      "size": 4947694,
+      "sha256": "d0ef5463a49a51a6cb2f8ad73e0c4bc3f9b704d3d3646636d28cc5a39f4aeaa4",
       "min_installer": "1.0.27",
       "channel": "f16v.public.1",
       "installer_versions": [
