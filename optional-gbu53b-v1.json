@@ -1,0 +1,12 @@
+{
+  "schema": "f16v.optional.gbu53b/1",
+  "id": "dlc.gbu53b_model",
+  "version": "1.0",
+  "channel": "f16v.public.1",
+  "installer_versions": [
+    "1.0.34"
+  ],
+  "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/gbu53b-model-v1.0/POBIT_F16V_GBU53B_MODEL_1.0.zip",
+  "size": 95038748,
+  "sha256": "6da3e3c7292f8b81666413794e1b99135c75ea98a3cbc9c9b391943b28e32ad2"
+}
