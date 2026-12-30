@@ -3,7 +3,7 @@
   "channel": "release",
   "repository": "Jonitane/F16V-Pobit",
   "installer_versions": [
-    "1.0.27"
+    "1.0.28"
   ],
   "from_versions": [
     "3.5",
@@ -17,108 +17,458 @@
     "3.53",
     "3.54"
   ],
-  "version": "3.5.5",
-  "core_version": "3.51.18",
-  "label": "V3.5.5 Release",
-  "release_id": "20261229_V3.5.5_Update356",
+  "version": "3.5.6",
+  "core_version": "3.51.30",
+  "label": "V3.5.6 Release",
+  "release_id": "20261231_V3.5.6_1500",
   "items": [
     {
       "id": "f16v_base",
       "kind": "component",
       "name": "F16V Core",
-      "version": "3.51.18",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/F16V_CORE_3.51.18.zip",
-      "size": 4957891,
-      "sha256": "deb17fbbf077f9b3e30668a301997b127e466760511793eeacd7d2df3069ba63",
-      "min_installer": "1.0.27",
+      "version": "3.51.30",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_CORE_3.51.30.zip",
+      "size": 5089514,
+      "sha256": "7bf3bf06ccb5b5b2d78507ad68f4903933df93d8104f3d7844d6234d30e766ef",
       "channel": "f16v.public.1",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     },
     {
       "id": "interface.datalink",
       "kind": "component",
       "name": "DataLink",
-      "version": "1.54",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/POBIT_F16V_DATALINK_1.54.zip",
-      "size": 799711,
-      "sha256": "6bde3fb574d975a90ee3e421c1fd992a121988612162101971d303ddb010ce83",
-      "min_installer": "1.0.27",
+      "version": "1.57",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/POBIT_F16V_DATALINK_1.57.zip",
+      "size": 805335,
+      "sha256": "959386fc3a44c5102cc20bf516e580b8f8fb39ab2143fc09a1ca2ab1c4337ff0",
       "channel": "f16v.public.1",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     },
     {
       "id": "core.resources",
       "kind": "component",
       "name": "Shared Resources",
-      "version": "1.88",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/POBIT_F16V_RESOURCES_1.88_Update.zip",
-      "size": 534758007,
-      "sha256": "77cebb5356ca09bd026f6a526fd128f2fb3f1acb3b87f97a47e322e7fd659043",
-      "min_installer": "1.0.27",
+      "version": "1.99",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/POBIT_F16V_RESOURCES_1.99_Update.zip",
+      "size": 4798940,
+      "sha256": "01423d4de0cc3c8aad3c513e734e1114c675b336a5017bb89055faf76168d94d",
       "channel": "f16v.public.1",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.aaq13",
+      "kind": "component",
+      "name": "AN/AAQ-13",
+      "version": "1.11",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_AAQ13_1.11.zip",
+      "size": 19577577,
+      "sha256": "a2d2b75af9825f8b1464173fae0cea886c9e66b169a579dfcdd861b3a97407ef",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.alq_213",
+      "kind": "component",
+      "name": "ALQ-213",
+      "version": "1.09",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_ALQ_213_1.09.zip",
+      "size": 26066430,
+      "sha256": "631ec69574b95d351bdb1e9c910b99a1e41de4a9c9034ab41b5e92194af8cab6",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.aspis_ii",
+      "kind": "component",
+      "name": "ASPIS II",
+      "version": "1.06.16.9",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_ASPIS_II_1.06.16.9.zip",
+      "size": 73168807,
+      "sha256": "00bf2d2c1f75e696fcbc8cd4cff27e3476c7cb2d9fd27ec28c0251532a899800",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.aux",
+      "kind": "component",
+      "name": "AUX",
+      "version": "1.14",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_DRAG_CHUTE_1.14.zip",
+      "size": 47234484,
+      "sha256": "cbbfa1b85bcfd233a9ed31f2a61777d10a2ab20fa2138efd999e0546683e4c1e",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.aww13",
+      "kind": "component",
+      "name": "AN/AWW-13",
+      "version": "1.03",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_AWW13_1.03.zip",
+      "size": 637152,
+      "sha256": "e00cdbcf52c238c92ad8f3bca457751fcd2df395843c36e4edab34f61274d95a",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.cft",
+      "kind": "component",
+      "name": "Conformal Fuel Tanks",
+      "version": "1.05",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_CFT_1.05.zip",
+      "size": 11466904,
+      "sha256": "7b4686f6263aee4efca3d6ffa6985449691d77d0d9a927f84f816d640c541ff7",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.cpd",
+      "kind": "component",
+      "name": "CPD",
+      "version": "1.18.16.17",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_CPD_1.18.16.17.zip",
+      "size": 32255938,
+      "sha256": "f9d064e04c3d9e87cf38dc58095c71646886db6746fea795144f9ad2db2bb63f",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.d_spine",
+      "kind": "component",
+      "name": "Dorsal Spine",
+      "version": "1.03",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_D_SPINE_1.03.zip",
+      "size": 56115012,
+      "sha256": "d4dd6fccac5683f457db76fb8029f55e62fc233f7ed4065bf145628f5b768d91",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.dalt",
+      "kind": "component",
+      "name": "Digital Altimeter",
+      "version": "1.5",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_DALT_1.5.zip",
+      "size": 44748111,
+      "sha256": "b2d16119d39c620666108525cfa18797f8b5bfb46d0ceac9a632f584b0ff265f",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.cockpit_hd",
+      "kind": "component",
+      "name": "HD Cockpit Textures",
+      "version": "1.12",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_COCKPIT_HD_1.12.zip",
+      "size": 135312689,
+      "sha256": "e9a64e9a034d84ff84d7c6d521a3cba170258925e55aa65b9a4556ba85ad90d4",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.ecm_lights_link16",
+      "kind": "component",
+      "name": "ECM Lights and Link 16",
+      "version": "1.02.16.20",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_ECM_LIGHTS_LINK16_1.02.16.20.zip",
+      "size": 12582661,
+      "sha256": "60680fd963c4db93b08351578e1f8cca5f97d4a41f44003e696e28e64394d4ac",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     },
     {
       "id": "dlc.f16d",
       "kind": "component",
       "name": "F-16D",
-      "version": "1.91",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/F16V_DLC_F16D_1.91.zip",
-      "size": 131411980,
-      "sha256": "571076e5882379be4ce3862c87324b7ea24822ccddf57a1932ae4a72400337ef",
-      "min_installer": "1.0.27",
+      "version": "1.94",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_F16D_1.94.zip",
+      "size": 232491560,
+      "sha256": "beba05e2e51f4ac68d59d41ee71630b2d17926a5ec12866a40533ed3d9ac91fb",
       "channel": "f16v.public.1",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.gbu_sdb",
+      "kind": "component",
+      "name": "GBU / SDB",
+      "version": "1.14",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_GBU_SDB_1.14.zip",
+      "size": 19463284,
+      "sha256": "2e1b49018bfb2df44e47f1770fafcb232031f839c2e94efc89a425fdc03643ea",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.helmet_scorpion",
+      "kind": "component",
+      "name": "Scorpion Helmet",
+      "version": "1.07.16.7",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_HELMET_SCORPION_1.07.16.7.zip",
+      "size": 35145478,
+      "sha256": "44c267bcb147bf13acd8c943a8b3764730147f1c6083c2abd92436b19653ab1d",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.helmet_scorpion_hmd",
+      "kind": "component",
+      "name": "Scorpion HMD",
+      "version": "1.07.16.6",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_HELMET_SCORPION_HMD_1.07.16.6.zip",
+      "size": 35195508,
+      "sha256": "fb900c7bcaed3974716036f64312e218dc53a91bf5896fbdc4005be5c626bc3e",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.no_iff",
+      "kind": "component",
+      "name": "No IFF",
+      "version": "1.01.16.19",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_NO_IFF_1.01.16.19.zip",
+      "size": 4108,
+      "sha256": "070974c9dce7d55fe7d43d8eed761584f1d60e06cb3de152c111da43fcfc21ff",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.pids_plus",
+      "kind": "component",
+      "name": "PIDS+",
+      "version": "1.08",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_PIDS_PLUS_1.08.zip",
+      "size": 39812692,
+      "sha256": "9f9f53ef82c612971cc8a9498002edb231d6ab590e5e557eebfb1d69d02456fe",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     },
     {
       "id": "dlc.pilot_motion",
+      "kind": "component",
       "name": "Pilot Motion System",
-      "kind": "component",
+      "version": "1.18",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_PILOT_MOTION_1.18.zip",
+      "size": 3372971,
+      "sha256": "3fa1c5f0489a6c351035ebe32026641b8de8aae32c6e43c64189e5388a5037e5",
       "channel": "f16v.public.1",
-      "min_installer": "1.0.27",
       "installer_versions": [
-        "1.0.27"
+        "1.0.28"
       ],
-      "version": "1.17",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/F16V_DLC_PILOT_MOTION_1.17.zip",
-      "sha256": "8f9a5d36f9145edc3ff5dc659ab11b77a3f3da4a6651e7ca395d5390f2ab671b",
-      "size": 3215752
+      "min_installer": "1.0.28"
     },
     {
-      "id": "dlc.cpd",
-      "name": "CPD",
+      "id": "dlc.pw220",
       "kind": "component",
+      "name": "PW-220",
+      "version": "1.07",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_PW220_1.07.zip",
+      "size": 48424628,
+      "sha256": "3bb4b4bd04acb3f8e8121cad26ceba32c26139b05928ca91943e6d5a2802c148",
       "channel": "f16v.public.1",
-      "version": "1.18.16.16",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/F16V_DLC_CPD_1.18.16.16.zip",
-      "sha256": "21bbd17da7334262c0b9ab6acbbad4a36f6f3513fccbfbea8034b24784b17328",
-      "size": 31728566,
-      "min_installer": "1.0.27",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     },
     {
-      "id": "dlc.dalt",
-      "name": "Digital Altimeter",
+      "id": "dlc.pw229",
       "kind": "component",
+      "name": "PW-229",
+      "version": "1.08",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_PW229_1.08.zip",
+      "size": 3872133,
+      "sha256": "6430ac5a8782ba679a95e8adc0fdbc76fd715ea0ad96ef1d1f175d886a7103ba",
       "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.war_hud_cg",
+      "kind": "component",
+      "name": "WAR HUD",
+      "version": "1.11.16.7",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WAR_HUD_1.11.16.7.zip",
+      "size": 13476572,
+      "sha256": "996403cd5ab5107e8be80d46ef42774d325ae7dd4c836a016e07adc966cf2441",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.weapon_agm88",
+      "kind": "component",
+      "name": "AGM-88",
+      "version": "1.08",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WEAPON_AGM88_1.08.zip",
+      "size": 25295504,
+      "sha256": "0d44eeede2834e2a327062aac9580d585d75b9072b72fd442bcc035616775d33",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.weapon_agm88j",
+      "kind": "component",
+      "name": "AGM-88J",
+      "version": "1.04",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WEAPON_AGM88J_1.04.zip",
+      "size": 8214992,
+      "sha256": "29e1e66ab11c62b521eaefffafe923099d2c8e76f45118760f4268d2812bcd32",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.weapon_amraam",
+      "kind": "component",
+      "name": "AMRAAM",
+      "version": "1.06",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WEAPON_AMRAAM_1.06.zip",
+      "size": 5260229,
+      "sha256": "78c899ee93e52915a259b3856f258b5ad1c7e7364f2c622ceaabc1137ce942e6",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.weapon_gbu_too",
+      "kind": "component",
+      "name": "GBU TOO",
+      "version": "1.05",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WEAPON_GBU_TOO_1.05.zip",
+      "size": 46115549,
+      "sha256": "61e7c0f2bddf0bc0f31682d55fc671065ca1f7cc7abcbe4e3b2a96241b774640",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.weapon_sow",
+      "kind": "component",
+      "name": "Stand-Off Weapons",
+      "version": "1.06",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_WEAPON_SOW_1.06.zip",
+      "size": 14973528,
+      "sha256": "6f7806db9e7098e4c59fbf25c143298f8f3e46f06e34535284a426ed70eb3fb5",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.hud_tv_colorfu",
+      "kind": "component",
+      "name": "HUD TV(Colorfu)",
+      "version": "1.4",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_HUD_TV_COLORFU_1.4.zip",
+      "size": 16564064,
+      "sha256": "b69c4a9e6832e1abbfaf6c5c30382ff1def019e8c57753b9fe92a510aee1e879",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.fuselage_vent",
+      "kind": "component",
+      "name": "Fuselage Vent",
       "version": "1.2",
-      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.5/F16V_DLC_DALT_1.2.zip",
-      "sha256": "0d9c5337d91f2639085a4c5f4196c5d9ef50a6d387e30973758357b1a195265e",
-      "size": 44629684,
-      "min_installer": "1.0.27",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_FUSELAGE_VENT_1.2.zip",
+      "size": 962614,
+      "sha256": "065dd302713d20f433474d8b06575afb88e9d89f569734ad3294ddf0abd3c2bf",
+      "channel": "f16v.public.1",
       "installer_versions": [
-        "1.0.27"
-      ]
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
+    },
+    {
+      "id": "dlc.dsi",
+      "kind": "component",
+      "name": "DSI Intake",
+      "version": "1.0",
+      "url": "https://github.com/Jonitane/F16V-Pobit/releases/download/v3.5.6/F16V_DLC_DSI_1.0.zip",
+      "size": 2883673,
+      "sha256": "a3999cb711567d577210d3aefda03f871baa8d3476cbfe784fd92b64e5361726",
+      "channel": "f16v.public.1",
+      "installer_versions": [
+        "1.0.28"
+      ],
+      "min_installer": "1.0.28"
     }
   ]
 }
